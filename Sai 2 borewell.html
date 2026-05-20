@@ -1,0 +1,322 @@
+DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>साई बोरवेल | Sai Borewell Drilling Services</title>
+    <meta name="description" content="पुणे जिल्ह्यातील विश्वसनीय बोरवेल ड्रिलिंग सर्व्हिसेस. 6½", 7½" आणि 4½" बोरवेल. उच्च दाब मशीन.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --accent: #dc2626;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        .header {
+            background: linear-gradient(rgba(30,58,138,0.95), rgba(30,58,138,0.95)), url('https://images.unsplash.com/photo-1581094288338-9c3f4b4b4b4b') center/cover;
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+        }
+        .nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .logo span {
+            color: var(--accent);
+        }
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://i.ibb.co/mVFSFkqK/carousel-02.jpg') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-top: 80px;
+        }
+        .hero-content {
+            max-width: 800px;
+            padding: 20px;
+        }
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+        }
+        .hero .marathi {
+            font-size: 2.8rem;
+            color: #facc15;
+            margin-bottom: 10px;
+        }
+        .cta-button {
+            background: var(--accent);
+            color: white;
+            padding: 15px 35px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: all 0.3s;
+        }
+        .cta-button:hover {
+            transform: scale(1.05);
+            background: #b91c1c;
+        }
+        section {
+            padding: 80px 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: var(--primary);
+        }
+        .services {
+            background: #f8fafc;
+        }
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .service-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        .service-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+        .service-card h3 {
+            padding: 20px;
+            color: var(--primary);
+        }
+        .about {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+        }
+        .about-image {
+            flex: 1;
+            min-width: 300px;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .gallery img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .contact {
+            background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+            color: white;
+        }
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        footer {
+            background: #111827;
+            color: #9ca3af;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .hero .marathi { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <i class="fas fa-water"></i>
+                <span>साई</span> बोरवेल
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">मुख्य पृष्ठ</a></li>
+                <li><a href="#services">सेवा</a></li>
+                <li><a href="#about">आमच्याबद्दल</a></li>
+                <li><a href="#gallery">गॅलरी</a></li>
+                <li><a href="#contact">संपर्क</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="marathi">साई बोरवेल</h1>
+            <h1>DRILLING SERVICES</h1>
+            <p style="font-size: 1.4rem; margin: 20px 0;">उच्च दाब मशीनद्वारे ६½", ७½" शेतीसाठी आणि ४½" घरगुती व औद्योगिक बोरवेल</p>
+            <button onclick="document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });" class="cta-button">
+                <i class="fas fa-phone"></i> आता कॉल करा
+            </button>
+            <p style="margin-top: 30px; font-size: 1.1rem;">
+                <strong>प्रकाश चव्हाण</strong><br>
+                89754 84950 | 95115 71414
+            </p>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">आमच्या सेव्हा</h2>
+            <div class="service-grid">
+                <div class="service-card">
+                    <img src="https://i.ibb.co/FcBwfZJ/images.jpg" alt="बोरवेल ड्रिलिंग">
+                    <h3>शेतीसाठी बोरवेल</h3>
+                    <p style="padding: 0 20px 25px;">६½" आणि ७½" उच्च दाब मशीनद्वारे शेतीसाठी खोल बोरवेल.</p>
+                </div>
+                <div class="service-card">
+                    <img src="https://i.ibb.co/jkbGpVL9/IMG-20260519-185704.jpg" alt="घरगुती बोरवेल">
+                    <h3>घरगुती व औद्योगिक</h3>
+                    <p style="padding: 0 20px 25px;">४½" बोरवेल - घर, सोसायटी आणि उद्योगांसाठी.</p>
+                </div>
+                <div class="service-card">
+                    <img src="https://i.ibb.co/h12C7Gsd/f29ac053f7cc20df068145361ce0a74f.jpg" alt="ट्रक मशीन">
+                    <h3>मोबाइल ड्रिलिंग युनिट</h3>
+                    <p style="padding: 0 20px 25px;">आधुनिक ट्रक माउंटेड ड्रिलिंग मशीन. जलद आणि विश्वसनीय सेवा.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <div class="container about">
+            <div class="about-text">
+                <h2 style="color: var(--primary); font-size: 2.2rem; margin-bottom: 25px;">आमच्याबद्दल</h2>
+                <p>साई बोरवेल ही पुणे जिल्ह्यातील (जुन्नर तालुका) अग्रगण्य बोरवेल ड्रिलिंग कंपनी आहे. आमच्याकडे अत्याधुनिक उच्च दाब मशीन उपलब्ध आहेत ज्यामुळे आम्ही वेगवान आणि गुणवत्तापूर्ण काम करतो.</p>
+                <br>
+                <p>शेतकऱ्यांसाठी आणि घरगुती ग्राहकांसाठी आम्ही विश्वासार्ह आणि किफायतशीर सेवा देतो. योग्य दरात उत्तम काम.</p>
+                <br>
+                <ul style="list-style: none;">
+                    <li style="margin: 10px 0;"><i class="fas fa-check" style="color: #16a34a;"></i> १०+ वर्षांचा अनुभव</li>
+                    <li style="margin: 10px 0;"><i class="fas fa-check" style="color: #16a34a;"></i> २४ तास सेवा उपलब्ध</li>
+                    <li style="margin: 10px 0;"><i class="fas fa-check" style="color: #16a34a;"></i> पूर्ण हमी</li>
+                </ul>
+            </div>
+            <div class="about-image">
+                <img src="https://i.ibb.co/DPh2G6LZ/IMG-20260519-195414.jpg" alt="ड्रिलिंग मशीन" style="width:100%; height:auto;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" style="background: #f8fafc;">
+        <div class="container">
+            <h2 class="section-title">आमचे काम</h2>
+            <div class="gallery">
+                <img src="https://i.ibb.co/3m7XQ2pC/c10b832a1d9b9894046e7b8a3cb24557.jpg" alt="पाणी काढणे">
+                <img src="https://i.ibb.co/V08k3Y35/fully-automatic-borewell-drilling-service-128.jpg" alt="ड्रिलिंग प्रक्रिया">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" style="color:white;">संपर्क करा</h2>
+            <div class="contact-info">
+                <div>
+                    <h3><i class="fas fa-user"></i> प्रकाश चव्हाण</h3>
+                    <p style="font-size: 1.5rem; margin: 15px 0;">
+                        <a href="tel:8975484950" style="color:white; text-decoration:none;">📞 89754 84950</a><br><br>
+                        <a href="tel:9511571414" style="color:white; text-decoration:none;">📞 95115 71414</a>
+                    </p>
+                </div>
+                <div>
+                    <h3><i class="fas fa-map-marker-alt"></i> आमचा पत्ता</h3>
+                    <p>मु. पो. राजुरी,<br>ता. जुन्नर, जि. पुणे,<br>राजुरी, पुणे, महाराष्ट्र</p>
+                </div>
+                <div>
+                    <h3><i class="fas fa-clock"></i> उपलब्धता</h3>
+                    <p>सोमवार ते रविवार<br>सकाळी ६ ते रात्री १०</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 साई बोरवेल ड्रिलिंग सर्व्हिसेस | All Rights Reserved</p>
+        <p>Designed for Prakash Chavan, Rajuri, Junnar, Pune</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                if (this.getAttribute('href') !== '#') {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Mobile menu (simple alert for now)
+        console.log("%c✅ Sai Borewell Website Ready!", "color: #1e3a8a; font-size: 16px;");
+    </script>
+</body>
+</html>>
